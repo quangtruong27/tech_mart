@@ -21,21 +21,17 @@ import java.util.List;
 @Table(name = "order")
 public class Order {
 
-	@Id // Khai báo khóa chính (Primary Key)
-	@GeneratedValue(strategy = GenerationType.IDENTITY) // Khóa chính tự động tăng (Auto Increment)
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	Long id;
 
-	// Thiết lập quan hệ Nhiều-Một (Many-to-One) với bảng "users".
-	// FetchType.LAZY giúp tối ưu hóa hiệu năng bằng cách chỉ nạp thông tin user khi thực sự cần gọi đến.
 	@ManyToOne(fetch = FetchType.LAZY)
-	@JoinColumn(name = "user_id", nullable = false) // Tên cột khóa ngoại trong DB
+	@JoinColumn(name = "user_id", nullable = false)
 	User user;
 
-	// Tổng giá trị đơn hàng, định nghĩa chính xác độ chia thập phân trong DB (precision và scale)
 	@Column(name = "total_amount", nullable = false, precision = 15, scale = 2)
 	BigDecimal totalAmount;
 
-	// Lưu trữ trạng thái đơn hàng dạng chuỗi String trong DB (thay vì lưu dạng index số nguyên mặc định)
 	@Enumerated(EnumType.STRING)
 	@Column(nullable = false)
 	@Builder.Default
@@ -47,23 +43,17 @@ public class Order {
 	@Column(nullable = false, length = 20)
 	String phone;
 
-	// Thiết lập quan hệ Một-Nhiều (One-to-Many) với bảng "order_items".
-	// cascade = CascadeType.ALL: Mọi thao tác lưu/xóa trên Order sẽ tự động tác động đến OrderItem đi kèm.
-	// orphanRemoval = true: Tự động xóa các OrderItem mồ côi ra khỏi DB nếu chúng bị loại ra khỏi list.
 	@OneToMany(mappedBy = "order", cascade = CascadeType.ALL, orphanRemoval = true)
 	@Builder.Default
 	List<OrderItem> items = new ArrayList<>();
 
-	// Thiết lập quan hệ Một-Một (One-to-One) hai chiều với bảng "payments".
 	@OneToOne(mappedBy = "order", cascade = CascadeType.ALL, orphanRemoval = true)
 	Payment payment;
 
-	// Tự động ghi nhận thời gian tạo bản ghi
 	@CreationTimestamp
 	@Column(name = "created_at", updatable = false)
 	LocalDateTime createdAt;
 
-	// Tự động ghi nhận thời gian cập nhật bản ghi gần nhất
 	@UpdateTimestamp
 	@Column(name = "updated_at")
 	LocalDateTime updatedAt;
