@@ -1,18 +1,17 @@
-package com.quangtruong.coretech.service.impl;
+package com.quangtruong.techmart.service.impl;
 
-import com.quangtruong.coretech.dto.PageResponse;
-import com.quangtruong.coretech.dto.user.UserRequest;
-import com.quangtruong.coretech.dto.user.UserResponse;
-import com.quangtruong.coretech.dto.user.UserUpdateRequest;
-import com.quangtruong.coretech.entity.Role;
-import com.quangtruong.coretech.entity.User;
-import com.quangtruong.coretech.enums.UserStatus;
-import com.quangtruong.coretech.exception.AppException;
-import com.quangtruong.coretech.exception.ErrorCode;
-import com.quangtruong.coretech.mapper.UserMapper;
-import com.quangtruong.coretech.repository.RoleRepository;
-import com.quangtruong.coretech.repository.UserRepository;
-import com.quangtruong.coretech.service.IUserService;
+import com.quangtruong.techmart.dto.user.UserRequest;
+import com.quangtruong.techmart.dto.user.UserResponse;
+import com.quangtruong.techmart.dto.user.UserUpdateRequest;
+import com.quangtruong.techmart.entity.Role;
+import com.quangtruong.techmart.entity.User;
+import com.quangtruong.techmart.entity.UserStatus;
+import com.quangtruong.techmart.exception.AppException;
+import com.quangtruong.techmart.exception.ErrorCode;
+import com.quangtruong.techmart.mapper.IUserMapper;
+import com.quangtruong.techmart.repository.RoleRepository;
+import com.quangtruong.techmart.repository.UserRepository;
+import com.quangtruong.techmart.service.IUserService;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;
 import lombok.experimental.FieldDefaults;
@@ -35,7 +34,7 @@ public class UserService implements IUserService {
 
     UserRepository userRepository;
     RoleRepository roleRepository;
-    UserMapper userMapper;
+    IUserMapper userMapper;
     PasswordEncoder passwordEncoder;
 
     @Override
