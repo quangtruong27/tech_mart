@@ -1,9 +1,9 @@
-package com.quangtruong.coretech.service;
+package com.quangtruong.techmart.service;
 
-import com.quangtruong.coretech.dto.authenticate.AuthenticationRequest;
-import com.quangtruong.coretech.dto.authenticate.AuthenticationResponse;
-import com.quangtruong.coretech.dto.introspect.IntrospectRequest;
-import com.quangtruong.coretech.dto.introspect.IntrospectResponse;
+import com.quangtruong.techmart.dto.authenticate.AuthenticationRequest;
+import com.quangtruong.techmart.dto.authenticate.AuthenticationResponse;
+import com.quangtruong.techmart.dto.introspect.IntrospectRequest;
+import com.quangtruong.techmart.dto.introspect.IntrospectResponse;
 
 public interface IAuthenticationService {
 	AuthenticationResponse login(AuthenticationRequest authenticationRequest);

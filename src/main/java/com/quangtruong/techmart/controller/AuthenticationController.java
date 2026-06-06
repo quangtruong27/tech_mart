@@ -1,11 +1,11 @@
-package com.quangtruong.coretech.controller;
+package com.quangtruong.techmart.controller;
 
 import com.quangtruong.coretech.dto.ApiResponse;
-import com.quangtruong.coretech.dto.authenticate.AuthenticationRequest;
-import com.quangtruong.coretech.dto.authenticate.AuthenticationResponse;
-import com.quangtruong.coretech.dto.introspect.IntrospectRequest;
-import com.quangtruong.coretech.dto.introspect.IntrospectResponse;
-import com.quangtruong.coretech.service.IAuthenticationService;
+import com.quangtruong.techmart.dto.authenticate.AuthenticationRequest;
+import com.quangtruong.techmart.dto.authenticate.AuthenticationResponse;
+import com.quangtruong.techmart.dto.introspect.IntrospectRequest;
+import com.quangtruong.techmart.dto.introspect.IntrospectResponse;
+import com.quangtruong.techmart.service.IAuthenticationService;
 import jakarta.validation.Valid;
 import lombok.AccessLevel;
 import lombok.AllArgsConstructor;
