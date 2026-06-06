@@ -8,6 +8,8 @@ import com.quangtruong.techmart.exception.AppException;
 import com.quangtruong.techmart.exception.ErrorCode;
 import com.quangtruong.techmart.mapper.IReviewMapper;
 import com.quangtruong.techmart.repository.IProductRepository;
+import com.quangtruong.techmart.repository.IOrderRepository;
+import com.quangtruong.techmart.repository.IReviewRepository;
 import com.quangtruong.techmart.repository.UserRepository;
 import com.quangtruong.techmart.service.IReviewService;
 import lombok.AccessLevel;
@@ -29,7 +31,7 @@ import java.util.List;
 @FieldDefaults(level = AccessLevel.PRIVATE, makeFinal = true)
 public class ReviewService implements IReviewService {
 
-    IReviewService reviewRepository;
+    IReviewRepository reviewRepository;
     IProductRepository productRepository;
     IOrderRepository orderRepository;
     UserRepository userRepository;
