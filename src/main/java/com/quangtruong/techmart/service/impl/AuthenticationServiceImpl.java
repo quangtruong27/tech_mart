@@ -10,6 +10,7 @@ import com.quangtruong.techmart.dto.authenticate.AuthenticationResponse;
 import com.quangtruong.techmart.dto.introspect.IntrospectRequest;
 import com.quangtruong.techmart.dto.introspect.IntrospectResponse;
 import com.quangtruong.techmart.entity.User;
+import com.quangtruong.techmart.entity.UserStatus;
 import com.quangtruong.techmart.exception.AppException;
 import com.quangtruong.techmart.exception.ErrorCode;
 import com.quangtruong.techmart.repository.UserRepository;
