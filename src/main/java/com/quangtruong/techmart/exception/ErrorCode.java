@@ -18,6 +18,7 @@ public enum ErrorCode {
 	USER_NOT_FOUND(40401, "User not found!", HttpStatus.NOT_FOUND),
 	EMAIL_EXISTED(40001, "Email already exists!", HttpStatus.BAD_REQUEST),
 	ROLE_NOT_FOUND(40402, "Role not found!", HttpStatus.NOT_FOUND),
+	ROLE_EXISTED(40008, "Role name already exists!", HttpStatus.BAD_REQUEST),
 	USER_BLOCKED(40302, "User account is locked!", HttpStatus.FORBIDDEN),
 
 	//BRAND
