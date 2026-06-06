@@ -1,6 +1,6 @@
 package com.quangtruong.techmart.controller;
 
-import com.quangtruong.coretech.dto.ApiResponse;
+import com.quangtruong.techmart.dto.ApiResponse;
 import com.quangtruong.techmart.dto.authenticate.AuthenticationRequest;
 import com.quangtruong.techmart.dto.authenticate.AuthenticationResponse;
 import com.quangtruong.techmart.dto.introspect.IntrospectRequest;
