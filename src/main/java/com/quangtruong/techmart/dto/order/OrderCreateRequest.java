@@ -1,5 +1,6 @@
 package com.quangtruong.techmart.dto.order;
 
+import com.quangtruong.techmart.entity.PaymentMethod;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import lombok.*;
@@ -20,5 +21,5 @@ public class OrderCreateRequest {
     String phone;
 
     @NotNull(message = "Payment method is required")
-    PaymentMethod paymentMethod;
+	PaymentMethod paymentMethod;
 }
