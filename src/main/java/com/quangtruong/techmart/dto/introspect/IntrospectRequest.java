@@ -1,4 +1,4 @@
-package com.quangtruong.coretech.dto.introspect;
+package com.quangtruong.techmart.dto.introspect;
 
 import lombok.*;
 import lombok.experimental.FieldDefaults;

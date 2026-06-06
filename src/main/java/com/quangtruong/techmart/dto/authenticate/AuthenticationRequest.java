@@ -1,4 +1,4 @@
-package com.quangtruong.coretech.dto.authenticate;
+package com.quangtruong.techmart.dto.authenticate;
 
 import lombok.*;
 import lombok.experimental.FieldDefaults;
