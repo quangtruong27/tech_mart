@@ -1,6 +1,6 @@
 package com.quangtruong.techmart.exception;
 
-import com.quangtruong.coretech.dto.ApiResponse;
+import com.quangtruong.techmart.dto.ApiResponse;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.validation.FieldError;
