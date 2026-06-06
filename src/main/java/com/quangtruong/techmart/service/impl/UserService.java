@@ -10,7 +10,7 @@ import com.quangtruong.techmart.entity.UserStatus;
 import com.quangtruong.techmart.exception.AppException;
 import com.quangtruong.techmart.exception.ErrorCode;
 import com.quangtruong.techmart.mapper.IUserMapper;
-import com.quangtruong.techmart.repository.RoleRepository;
+import com.quangtruong.techmart.repository.IRoleRepository;
 import com.quangtruong.techmart.repository.UserRepository;
 import com.quangtruong.techmart.service.IUserService;
 import lombok.AccessLevel;
@@ -34,7 +34,7 @@ import java.util.Set;
 public class UserService implements IUserService {
 
     UserRepository userRepository;
-    RoleRepository roleRepository;
+    IRoleRepository roleRepository;
     IUserMapper userMapper;
     PasswordEncoder passwordEncoder;
 
