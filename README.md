@@ -692,6 +692,5 @@ To scale Tech Mart into a distributed cloud backend system, the following update
 **Quang Truong**  
 *Java Backend Developer*
 * **GitHub:** [@quangtruong27](https://github.com/quangtruong27)
-* **Email:** [quangtruong.contact@example.com](mailto:quangtruong.contact@example.com)
-* **LinkedIn:** [linkedin.com/in/quangtruong-developer](https://linkedin.com)
+* **Email:** [quangtruong2717@gmail.com](mailto:quangtruong.contact@example.com)
 * *Feel free to connect or drop inquiries regarding backend development internships/freshman positions!*
